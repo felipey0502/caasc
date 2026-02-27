@@ -1,0 +1,85 @@
+:root {
+    --bg: #e0e5ec;
+    --shadow-light: #ffffff;
+    --shadow-dark: #a3b1c6;
+    --text: #444;
+    --blue: #4d7cfe;
+    --red: #ff4757;
+    --green: #2ed573;
+}
+
+body {
+    background-color: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.neu-container {
+    background: var(--bg);
+    padding: 30px;
+    border-radius: 40px;
+    box-shadow: 20px 20px 60px var(--shadow-dark), -20px -20px 60px var(--shadow-light);
+    width: 350px;
+    transition: width 0.4s ease;
+}
+
+.neu-container.wide { width: 500px; }
+
+.screen {
+    background: var(--bg);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: inset 6px 6px 12px var(--shadow-dark), inset -6px -6px 12px var(--shadow-light);
+    text-align: right;
+    margin-bottom: 25px;
+    min-height: 80px;
+}
+
+#history { color: #888; font-size: 0.9rem; height: 18px; }
+#current { color: var(--text); font-size: 2.5rem; font-weight: bold; margin-top: 5px; }
+
+.mode-switch {
+    width: 100%;
+    border: none;
+    padding: 10px;
+    border-radius: 12px;
+    background: var(--bg);
+    box-shadow: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
+    cursor: pointer;
+    margin-bottom: 20px;
+    color: var(--blue);
+    font-weight: bold;
+}
+
+.mode-switch:active { box-shadow: inset 2px 2px 5px var(--shadow-dark); }
+
+.keypad { display: flex; gap: 20px; }
+.grid-base { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; flex: 3; }
+.grid-sci { display: grid; grid-template-columns: 1fr; gap: 15px; flex: 1; }
+
+.btn {
+    border: none;
+    height: 60px;
+    border-radius: 15px;
+    background: var(--bg);
+    box-shadow: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:active {
+    box-shadow: inset 4px 4px 8px var(--shadow-dark), inset -4px -4px 8px var(--shadow-light);
+    transform: scale(0.98);
+}
+
+.btn-blue { color: var(--blue); }
+.btn-red { color: var(--red); }
+.btn-green { color: var(--green); }
+.btn-sci { color: #8e44ad; font-size: 0.9rem; }
